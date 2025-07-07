@@ -1,6 +1,4 @@
-### ZRAM Swap Configurator Optionals
-
-https://t.me/ryukinotes/6
+### [ZRAM Swap Configurator Optionals](https://t.me/ryukinotes/)
 
 What's ZRAM Swap? 
 
