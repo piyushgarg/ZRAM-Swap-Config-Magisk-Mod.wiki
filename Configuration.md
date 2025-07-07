@@ -12,6 +12,7 @@ You can create /data/media/0/optionals.prop or /sdcard/optionals.prop file yours
 
 ZRAM Swap Configurator resizes your device ZRAM Swap disk to 3 GB as **default**. But you can use ANY different value. M for Mega Byte. G for Giga Byte. This bellow is for example only. You can modify to any M or G value you want:
 
+### Options
 - Example to resize your device ZRAM disk to 768 MB instead:
 
 `zram.resize=768M`
