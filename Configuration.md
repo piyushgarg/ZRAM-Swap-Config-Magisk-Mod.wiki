@@ -1,8 +1,8 @@
-### [ZRAM Swap Configurator Optionals](https://t.me/ryukinotes/)
+## [ZRAM Swap Configurator Optionals](https://t.me/ryukinotes/)
 
 What's ZRAM Swap? 
 
-#### Simple Explanation of ZRAM Swap
+### Simple Explanation of ZRAM Swap
 
 An app task memory 100 MB for example  > 100 MB running in RAM while the app is opened > If we go directly to home without closing the app, the 100 MB will be cached in RAM > If we open another new app and the RAM is full enough, the 100 MB will be compressed to 35 MB and it's still in RAM, not going anywhere, so we have 65 MB free RAM for the new app. This compression is called as ZRAM Swap. ZRAM is swapping from normal file to compressed file and vice-versa, so it's also called as Swap. ZRAM Swap is faster, better, & safer than the old and depracated Swap Partition and Swap File, so do not use swap partition nor swap file if you are using ZRAM Swap.
 
