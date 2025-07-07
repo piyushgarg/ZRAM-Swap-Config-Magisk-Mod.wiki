@@ -17,9 +17,9 @@ For audio mods, you have to install AML, dirac misoundfx Remover, AOSP soundfx R
 2) Take a MAGISK/KERNELSU INSTALL LOG [#magisk_install_log](tg://search_hashtag?hashtag=magisk_install_log) (NOT MAGISK/KERNELSU LOG) if it's about Magisk module tap here: https://t.me/ryukinotes/72
 If you are still sending Magisk log instead of Magisk Install Log, you will receive a warning until you send the right Magisk Install Log.
 
-3) Take a full [#logcat](tg://search_hashtag?hashtag=logcat) [tap here](#Logcat)
+3) Take a full [#logcat](tg://search_hashtag?hashtag=logcat) [tap here](https://github.com/piyushgarg/ZRAM-Swap-Config-Magisk-Mod/wiki/Logcat)
 
-4) Take [#zfolder](tg://search_hashtag?hashtag=zfolder) tap here: https://t.me/ryukinotes/57
+4) Take [#zfolder](tg://search_hashtag?hashtag=zfolder) [tap here](https://github.com/piyushgarg/ZRAM-Swap-Config-Magisk-Mod/wiki/Z-Folder-Script)
 
 If you PM me without doing above, means no fixes and no answers or you may be blocked. You can only report 1 module per report. If you miss any file, you may be ignored.
 
