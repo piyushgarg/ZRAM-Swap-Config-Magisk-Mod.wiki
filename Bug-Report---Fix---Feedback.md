@@ -17,23 +17,7 @@ For audio mods, you have to install AML, dirac misoundfx Remover, AOSP soundfx R
 2) Take a MAGISK/KERNELSU INSTALL LOG [#magisk_install_log](tg://search_hashtag?hashtag=magisk_install_log) (NOT MAGISK/KERNELSU LOG) if it's about Magisk module tap here: https://t.me/ryukinotes/72
 If you are still sending Magisk log instead of Magisk Install Log, you will receive a warning until you send the right Magisk Install Log.
 
-3) Take a full [#logcat](tg://search_hashtag?hashtag=logcat) tap here: https://t.me/ryukinotes/73
-
-Logcat
-
-Install this Logcat Reader app: https://github.com/darshanparajuli/LogcatReader/releases.
-
-Before you open the Logcat app, install Termux first, and run this command:
-
-su -c pm grant com.dp.logcatapp android.permission.READ_LOGS
-
-Or run adb via PC:
-
-adb shell pm grant com.dp.logcatapp android.permission.READ_LOGS
-
-Another method if pm grant command is failed: https://t.me/androidryukimodsdiscussions/113604
-
-Open the app, go to settings > Buffers > checklist all (ignore if there is not), trigger the bugs so logcat can record the bugs, tap top right corner, tap save, share it to the author the saved logs. About 1 MB minimum and do not more than 10 MB. Do not filter! Do not type anything in search! FULL logcat is needed. Do not archive nor zip! If the log is still showing nothing, then use any other else logcat app.
+3) Take a full [#logcat](tg://search_hashtag?hashtag=logcat) [tap here](#Logcat)
 
 4) Take [#zfolder](tg://search_hashtag?hashtag=zfolder) tap here: https://t.me/ryukinotes/57
 
